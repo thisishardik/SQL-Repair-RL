@@ -11,7 +11,7 @@ This project is meant to be run on an HPC cluster, mainly Hyak's Klone. Follow t
 Run the following commands on a compute node with at least one GPU. First, create an empty `conda` environment and activate it:
 
 ```bash
-conda create -n sql-repair-rl --no-default-packages python=3.10.18
+conda create -n sql-repair-rl --no-default-packages python=3.12.16
 conda activate sql-repair-rl
 ```
 
@@ -42,17 +42,23 @@ export HF_HOME=/gscratch/stf/{user_name}/hugging_face
 
 Finally, go to `src/sql_repair_rl/config.py` and set `_user` (or add your entry to `user_info`) with your personal paths and cluster information.
 
+## Documentation
+
+- [`documents/DATA.md`](documents/DATA.md): Pipeline overview, dataset cleaning and auditing (`birdsql/six-gym-sqlite` and `birdsql/bird-critic-1.0-sqlite`), database-disjoint splitting strategy, and RL research tracks.
+- [`documents/ENV_AND_EVAL.md`](documents/ENV_AND_EVAL.md): Experimental invariance rules, 4-input/output contract, SQLite execution sandbox mechanics, equivalence verifier spec, and evaluation metrics.
+- [`documents/METHODS.md`](documents/METHODS.md): Baselines (`Zero-shot`, `SFT`, `GRPO`, `DAPO`/`Dr. GRPO`), novel RL mechanisms (`CE-GRPO`, `ARPO`, `HER-RL`, `Div-GRPO`), unified `RepairRL` composition, and ablation matrix.
+
 ## Repository Structure
 
 > Note: The pipeline stages below reflect initial project scaffolding and may evolve as the research direction is finalized.
 
 - `src/sql_repair_rl/`: Core package (`config.py`, `utils.py`, `data/`, `execution/`, `training/`, `evaluation/`).
 - `scripts/`: Numbered pipeline stages with `slurm/` subdirectories:
-  - `1-data/`: Dataset preparation (e.g., Spider/BIRD synthetic query corruption and SQLite error capture).
-  - `2-baseline/`: Zero-shot baseline evaluation (e.g., `Qwen2.5-Coder-1.5B-Instruct`).
-  - `3-sft/`: Optional supervised fine-tuning warm-up.
-  - `4-rl/`: GRPO RL training with TRL + Unsloth/LoRA and execution-based rewards.
-  - `5-evaluation/`: Held-out execution accuracy evaluation (Spider dev, BIRD Mini-Dev, BIRD-Critic-SQLite).
+  - `1-data/`: Dataset ingestion, cleaning, SQLite verification, and database-disjoint splitting (`six-gym-sqlite`, `bird-critic-1.0-sqlite`).
+  - `2-baseline/`: Zero-shot baseline evaluation (`Qwen2.5-Coder-1.5B-Instruct`).
+  - `3-sft/`: Optional lightweight supervised fine-tuning warm-up.
+  - `4-rl/`: RL training (`GRPO`, `DAPO`/`Dr. GRPO`, and novel repair RL methods) with execution-based verification.
+  - `5-evaluation/`: Held-out evaluation on unseen-DB validation splits and `bird-critic-1.0-sqlite`.
   - `6-report/`: Analysis notebooks, figures, and tables.
   - `utils/default.slurm`: Template Slurm script for Hyak Klone.
 - `prompts/`: Prompt templates for SQL repair and evaluation.

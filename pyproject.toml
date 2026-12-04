@@ -3,7 +3,7 @@ name = "sql-repair-rl"
 version = "0.1.0"
 description = "Reinforcement learning for SQL query repair using execution-based rewards."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "pip>=25.0.1",
     "setuptools>=78.1.0",

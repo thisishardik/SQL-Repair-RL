@@ -12,7 +12,7 @@ user_info = {
         "user_mail": "hardiksr@uw.edu",
         "user_name": "hardiksr",
         "hf_username": "hardiksr",
-        "env_name": "sql-repair-rl",
+        "env_name": "sql-repair",
         "code_dir": Path("/mmfs1/home/hardiksr/repository/SQL-Repair-RL"),
     },
 }
