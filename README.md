@@ -47,6 +47,7 @@ Finally, go to `src/sql_repair_rl/config.py` and set `_user` (or add your entry 
 - [`documents/DATA.md`](documents/DATA.md): Pipeline overview, dataset cleaning and auditing (`birdsql/six-gym-sqlite` and `birdsql/bird-critic-1.0-sqlite`), database-disjoint splitting strategy, and RL research tracks.
 - [`documents/ENV_AND_EVAL.md`](documents/ENV_AND_EVAL.md): Experimental invariance rules, 4-input/output contract, SQLite execution sandbox mechanics, equivalence verifier spec, and evaluation metrics.
 - [`documents/METHODS.md`](documents/METHODS.md): Baselines (`Zero-shot`, `SFT`, `GRPO`, `DAPO`/`Dr. GRPO`), novel RL mechanisms (`CE-GRPO`, `ARPO`, `HER-RL`, `Div-GRPO`), unified `RepairRL` composition, and ablation matrix.
+- [`documents/experiments/suryansh-baseline-sft/`](documents/experiments/suryansh-baseline-sft/): Zero-shot baseline on `bird-critic-1.0-sqlite` (15.7%) and the `BIRD-Talon-14B` SFT distillation pilot on `six-gym-sqlite`: results, learnings, and where the code and data live.
 
 ## Repository Structure
 

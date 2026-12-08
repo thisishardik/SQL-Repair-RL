@@ -108,7 +108,7 @@ Newest first. Add a row whenever something is finished.
 
 In priority order. The goal is to raise the share of mixed-result tasks before spending compute on GRPO.
 
-SFT methodology and the ablation plan: [SFT Approach for RL-SQL Repair: Research and Plan](https://claude.ai/artifact/4kYbYterjMWdgQFZrTNscm).
+SFT methodology and the ablation plan: [SFT Approach for RL-SQL Repair: Research and Plan](SFT_RESEARCH_PLAN.md).
 
 **Evaluation**
 

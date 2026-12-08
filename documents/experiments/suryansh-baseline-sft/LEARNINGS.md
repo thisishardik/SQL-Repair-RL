@@ -3,10 +3,11 @@
 What we learned taking Qwen2.5-Coder-1.5B-Instruct from a toy demo to a validated BIRD-CRITIC
 baseline, a researched SFT plan, and a 1,000-task BIRD-Talon-14B distillation pilot.
 
-> **Sources.** The docs in [`docs/`](docs/), the code in `scripts/` and `notebooks/`, and the run
-> outputs in `results/` and the team Drive folder, including the Dec 3–4 Talon pilot. Numbers
+> **Sources.** The write-ups in this folder, the code in `scripts/2-baseline/`, `scripts/3-sft/` and
+> `notebooks/`, the run outputs under `scripts/*/results/`, and the team Drive folder,
+> including the Dec 3–4 Talon pilot. Numbers
 > marked *(inference)* are derived from those files, not recorded at the time. Everything is
-> indexed in [`docs/ARTIFACTS.md`](docs/ARTIFACTS.md). Author: Suryansh (baseline evaluation and
+> indexed in this folder's [`README.md`](README.md). Author: Suryansh (baseline evaluation and
 > SFT methodology).
 
 ## TL;DR
@@ -32,7 +33,7 @@ baseline, a researched SFT plan, and a 1,000-task BIRD-Talon-14B distillation pi
 
 ## 1. What the baseline taught us
 
-Source: `results/baseline/20261125_0847/`, [`docs/project-log.md`](docs/project-log.md).
+Source: `scripts/2-baseline/results/20261125_0847/`, [`PROJECT_LOG.md`](PROJECT_LOG.md).
 
 | Category | Issues | Correct | Fix executes | Returns buggy SQL unchanged |
 |---|---|---|---|---|
@@ -58,7 +59,7 @@ Source: `results/baseline/20261125_0847/`, [`docs/project-log.md`](docs/project-
 
 ## 2. Evaluation engineering
 
-Source: [`scripts/2-baseline/bc_eval.py`](scripts/2-baseline/bc_eval.py).
+Source: [`scripts/2-baseline/bc_eval.py`](../../../scripts/2-baseline/bc_eval.py).
 
 - **Run every query inside `BEGIN ... ROLLBACK` on a scratch copy**, with a 15 s timeout. The
   500 tasks share 15 databases, so one destructive fix would poison every later task, and copying
@@ -99,7 +100,7 @@ Source: [`scripts/2-baseline/bc_eval.py`](scripts/2-baseline/bc_eval.py).
 
 ## 4. Method: why SFT before GRPO, and what kind
 
-Source: [`docs/sft-approach.md`](docs/sft-approach.md) (about 12 papers, 16 decisions).
+Source: [`SFT_RESEARCH_PLAN.md`](SFT_RESEARCH_PLAN.md) (about 12 papers, 16 decisions).
 
 - **RL reweights; it doesn't add.** GRPO can only sharpen fixes the model can already sample
   (Yue et al. 2025). With 83% of tasks never solved, something has to add ability first.
@@ -127,7 +128,7 @@ Source: [`docs/sft-approach.md`](docs/sft-approach.md) (about 12 papers, 16 deci
 
 ## 5. Dec 3: building verified SFT data
 
-Source: [`scripts/3-sft/sft_data.py`](scripts/3-sft/sft_data.py), `scripts/3-sft/data/`.
+Source: [`scripts/3-sft/sft_data.py`](../../../scripts/3-sft/sft_data.py), `scripts/3-sft/results/talon_pilot_20261204/`.
 
 ### Engineering lessons from wiring in the official verifier
 
@@ -153,7 +154,7 @@ Source: [`scripts/3-sft/sft_data.py`](scripts/3-sft/sft_data.py), `scripts/3-sft
 
 ### Pilot gold check: 1,000 SIX-GYM tasks, all 13 databases
 
-Source: `scripts/3-sft/data/gold_check.jsonl`.
+Source: `scripts/3-sft/results/talon_pilot_20261204/gold_check.jsonl`.
 
 | | Query | Management | Personalization | All |
 |---|---|---|---|---|
@@ -179,8 +180,8 @@ Source: `scripts/3-sft/data/gold_check.jsonl`.
 
 ### Talon-14B distillation pilot (Dec 3–4)
 
-Source: [`notebooks/sft_distill_talon.ipynb`](notebooks/sft_distill_talon.ipynb) (with outputs),
-[`scripts/3-sft/data/BIRD-Talon-14b_summary.json`](scripts/3-sft/data/BIRD-Talon-14b_summary.json).
+Source: [`notebooks/03_sft_data_talon.ipynb`](../../../notebooks/03_sft_data_talon.ipynb) (with outputs),
+[`scripts/3-sft/results/talon_pilot_20261204/BIRD-Talon-14b_summary.json`](../../../scripts/3-sft/results/talon_pilot_20261204/BIRD-Talon-14b_summary.json).
 The data files are in the team Drive (`sft_data/`).
 
 **Funnel** (1,000 tasks, stratified by category, seed 0):

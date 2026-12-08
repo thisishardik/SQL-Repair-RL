@@ -228,7 +228,7 @@ documentation/
 
 # ---- BIRD-CRITIC ground truth: keep private ----
 # The BIRD team asked that the BIRD-CRITIC answers (sol_sql + test_cases) not be published.
-# This repo is public, so anything that holds them stays in Drive (see docs/ARTIFACTS.md).
+# This repo is public, so anything that holds them stays in the team Drive (see documents/experiments/suryansh-baseline-sft/README.md).
 private/
 gt_sqlite*.jsonl
 results_full.csv

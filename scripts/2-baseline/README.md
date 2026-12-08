@@ -2,7 +2,7 @@
 
 `bc_eval.py` is the one-shot evaluation harness behind the 15.7% baseline for
 Qwen2.5-Coder-1.5B-Instruct. It is a plain Python module (no model inside). The notebook
-`notebooks/qwen_sql_repair_demo_v2.ipynb` (Steps 8 and 9) imports it, supplies `build_prompt`
+`notebooks/02_zero_shot_baseline.ipynb` (Steps 8 and 9) imports it, supplies `build_prompt`
 and `generate`, and calls the functions below.
 
 | Function | What it does |
@@ -22,6 +22,7 @@ official test cases (see `scripts/3-sft/sft_data.py`, which already uses them).
 
 **Private inputs, not in this repo.** The gold answers (`gt_sqlite.jsonl`, from the BIRD team's
 `sqlite_sol.zip`) and `results_full.csv` (which has a gold column) stay in Drive. See
-`docs/ARTIFACTS.md`.
+`documents/experiments/suryansh-baseline-sft/README.md`.
 
-Outputs of the Nov 25 run (no gold SQL) are in `results/baseline/20261125_0847/`.
+Outputs of the Nov 25 run (no gold SQL) are in [`results/20261125_0847/`](results/20261125_0847/).
+Results and lessons: [`LEARNINGS.md`](../../documents/experiments/suryansh-baseline-sft/LEARNINGS.md).
