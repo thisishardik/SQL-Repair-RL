@@ -1,0 +1,18 @@
+{
+  "tasks_selected": 1000,
+  "tasks_gold_ok": 786,
+  "examples_all": 1249,
+  "tasks_with_example": 690,
+  "yield_of_usable": 0.878,
+  "by_source": {
+    "unhinted": 545,
+    "hinted": 145
+  },
+  "thought_tokens_median": 541.0,
+  "share_thought_le_200": 0.0,
+  "leak_flagged": 488,
+  "pilot": true,
+  "teacher": "birdsql/BIRD-Talon-14b",
+  "k_unhinted": 4,
+  "time": "2026-12-04 00:37"
+}

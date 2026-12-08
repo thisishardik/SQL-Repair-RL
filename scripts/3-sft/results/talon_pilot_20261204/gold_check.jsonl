@@ -1,0 +1,1000 @@
+{"instance_id": "TRAIN_2557", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4196", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3408", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2775", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2856", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1424", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1231", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4907", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1931", "category": "Management", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute CREATE TABLE statement", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4607", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.2, "buggy_pass": null}
+{"instance_id": "TRAIN_1406", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2081", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_3091", "category": "Management", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.23, "buggy_pass": null}
+{"instance_id": "TRAIN_90", "category": "Management", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 2: interrupted", "gold_seconds": 11.34, "buggy_pass": null}
+{"instance_id": "TRAIN_4126", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2430", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.93, "buggy_pass": null}
+{"instance_id": "TRAIN_548", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": false}
+{"instance_id": "TRAIN_476", "category": "Management", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Timeout querying initial state", "gold_seconds": 11.31, "buggy_pass": false}
+{"instance_id": "TRAIN_4623", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": false}
+{"instance_id": "TRAIN_931", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": false}
+{"instance_id": "TRAIN_1953", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4693", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.5, "buggy_pass": null}
+{"instance_id": "TRAIN_8", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to create index", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_727", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_2076", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2998", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query execution failed - likely due to unsupported ALTER TABLE DROP COLUMN or other syntax error", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1653", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4629", "category": "Management", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query failed with error during execution", "gold_seconds": 5.76, "buggy_pass": false}
+{"instance_id": "TRAIN_1534", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_79", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2135", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3424", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4193", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.51, "buggy_pass": false}
+{"instance_id": "TRAIN_2392", "category": "Management", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with execution error", "gold_seconds": 0.37, "buggy_pass": null}
+{"instance_id": "TRAIN_1841", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_1507", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_2722", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": false}
+{"instance_id": "TRAIN_2151", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.54, "buggy_pass": null}
+{"instance_id": "TRAIN_716", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.54, "buggy_pass": null}
+{"instance_id": "TRAIN_4807", "category": "Management", "db_id": "movie_3", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "SQL execution failed", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_95", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4080", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.66, "buggy_pass": null}
+{"instance_id": "TRAIN_2503", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_317", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.08, "buggy_pass": null}
+{"instance_id": "TRAIN_3342", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.4, "buggy_pass": null}
+{"instance_id": "TRAIN_3716", "category": "Personalization", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2810", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3092", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4782", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_906", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_922", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": false}
+{"instance_id": "TRAIN_2676", "category": "Personalization", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1350", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.59, "buggy_pass": null}
+{"instance_id": "TRAIN_1657", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.39, "buggy_pass": null}
+{"instance_id": "TRAIN_1419", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.12, "buggy_pass": false}
+{"instance_id": "TRAIN_3680", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1871", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.26, "buggy_pass": null}
+{"instance_id": "TRAIN_1335", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_979", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.66, "buggy_pass": null}
+{"instance_id": "TRAIN_2046", "category": "Personalization", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.23, "buggy_pass": false}
+{"instance_id": "TRAIN_3320", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1826", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.9, "buggy_pass": null}
+{"instance_id": "TRAIN_328", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_3693", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4905", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1650", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_2891", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_3676", "category": "Personalization", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex returned 0 but expected 1.", "gold_seconds": 10.66, "buggy_pass": null}
+{"instance_id": "TRAIN_1242", "category": "Personalization", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.54, "buggy_pass": null}
+{"instance_id": "TRAIN_668", "category": "Personalization", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": false}
+{"instance_id": "TRAIN_561", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_1500", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.2, "buggy_pass": null}
+{"instance_id": "TRAIN_3894", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_2226", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4595", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_427", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_316", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_4479", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1239", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 12.63, "buggy_pass": null}
+{"instance_id": "TRAIN_2091", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1361", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_1959", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_588", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.95, "buggy_pass": null}
+{"instance_id": "TRAIN_2190", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.89, "buggy_pass": null}
+{"instance_id": "TRAIN_324", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_936", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4425", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 11.22, "buggy_pass": null}
+{"instance_id": "TRAIN_144", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.5, "buggy_pass": false}
+{"instance_id": "TRAIN_3104", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.97, "buggy_pass": null}
+{"instance_id": "TRAIN_3350", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_3747", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.04, "buggy_pass": false}
+{"instance_id": "TRAIN_3900", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.25, "buggy_pass": false}
+{"instance_id": "TRAIN_385", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.13, "buggy_pass": null}
+{"instance_id": "TRAIN_685", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.06, "buggy_pass": null}
+{"instance_id": "TRAIN_3987", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_2968", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": false}
+{"instance_id": "TRAIN_2666", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.96, "buggy_pass": null}
+{"instance_id": "TRAIN_2845", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_196", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2363", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3173", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.47, "buggy_pass": null}
+{"instance_id": "TRAIN_1414", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.13, "buggy_pass": false}
+{"instance_id": "TRAIN_3774", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": false}
+{"instance_id": "TRAIN_4861", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.86, "buggy_pass": null}
+{"instance_id": "TRAIN_3086", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4715", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1718", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3957", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.79, "buggy_pass": null}
+{"instance_id": "TRAIN_1213", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 11.21, "buggy_pass": false}
+{"instance_id": "TRAIN_1681", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4961", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 11.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3435", "category": "Query", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Ground truth query failed", "gold_seconds": 10.58, "buggy_pass": null}
+{"instance_id": "TRAIN_560", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": false}
+{"instance_id": "TRAIN_4726", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.22, "buggy_pass": null}
+{"instance_id": "TRAIN_818", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_1792", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.2, "buggy_pass": null}
+{"instance_id": "TRAIN_3333", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_3135", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": false}
+{"instance_id": "TRAIN_2071", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.45, "buggy_pass": false}
+{"instance_id": "TRAIN_2827", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.73, "buggy_pass": false}
+{"instance_id": "TRAIN_734", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3413", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3002", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.31, "buggy_pass": null}
+{"instance_id": "TRAIN_1990", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": false}
+{"instance_id": "TRAIN_813", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.16, "buggy_pass": null}
+{"instance_id": "TRAIN_1490", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.08, "buggy_pass": null}
+{"instance_id": "TRAIN_1206", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4399", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2282", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1586", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.46, "buggy_pass": null}
+{"instance_id": "TRAIN_1920", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.02, "buggy_pass": null}
+{"instance_id": "TRAIN_409", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_708", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.53, "buggy_pass": null}
+{"instance_id": "TRAIN_61", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": false}
+{"instance_id": "TRAIN_1559", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.66, "buggy_pass": null}
+{"instance_id": "TRAIN_2168", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_2636", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2587", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1836", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.42, "buggy_pass": false}
+{"instance_id": "TRAIN_3024", "category": "Query", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.09, "buggy_pass": false}
+{"instance_id": "TRAIN_2617", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_1763", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_211", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.43, "buggy_pass": null}
+{"instance_id": "TRAIN_1311", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3724", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3351", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4846", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3757", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.79, "buggy_pass": null}
+{"instance_id": "TRAIN_1149", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 7.52, "buggy_pass": null}
+{"instance_id": "TRAIN_1173", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.4, "buggy_pass": null}
+{"instance_id": "TRAIN_4551", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.55, "buggy_pass": null}
+{"instance_id": "TRAIN_4787", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.32, "buggy_pass": null}
+{"instance_id": "TRAIN_524", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": false}
+{"instance_id": "TRAIN_2683", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.33, "buggy_pass": null}
+{"instance_id": "TRAIN_4977", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.49, "buggy_pass": null}
+{"instance_id": "TRAIN_3189", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2205", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.71, "buggy_pass": null}
+{"instance_id": "TRAIN_2199", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3606", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_862", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2634", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.26, "buggy_pass": null}
+{"instance_id": "TRAIN_757", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2572", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1682", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_4434", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_135", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_592", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_584", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.53, "buggy_pass": null}
+{"instance_id": "TRAIN_4133", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1358", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_195", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3072", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_967", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_1356", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3329", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.59, "buggy_pass": null}
+{"instance_id": "TRAIN_3122", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.19, "buggy_pass": null}
+{"instance_id": "TRAIN_3371", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.07, "buggy_pass": null}
+{"instance_id": "TRAIN_247", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4689", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1143", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_105", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_504", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3784", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2397", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.75, "buggy_pass": null}
+{"instance_id": "TRAIN_1999", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1526", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2431", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 0.12, "buggy_pass": null}
+{"instance_id": "TRAIN_136", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.77, "buggy_pass": null}
+{"instance_id": "TRAIN_494", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.99, "buggy_pass": false}
+{"instance_id": "TRAIN_63", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.06, "buggy_pass": false}
+{"instance_id": "TRAIN_2692", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.85, "buggy_pass": null}
+{"instance_id": "TRAIN_1977", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.14, "buggy_pass": null}
+{"instance_id": "TRAIN_2319", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1656", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2995", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.54, "buggy_pass": null}
+{"instance_id": "TRAIN_4996", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.03, "buggy_pass": null}
+{"instance_id": "TRAIN_552", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3950", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_3727", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.62, "buggy_pass": false}
+{"instance_id": "TRAIN_151", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1928", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.79, "buggy_pass": null}
+{"instance_id": "TRAIN_1074", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute CREATE INDEX statements", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1013", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4361", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.2, "buggy_pass": null}
+{"instance_id": "TRAIN_687", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1815", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_1882", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1107", "category": "Management", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3003", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2556", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.24, "buggy_pass": null}
+{"instance_id": "TRAIN_3671", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2039", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_24", "category": "Management", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_1292", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1440", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2974", "category": "Management", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute CREATE TABLE statement", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3494", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.93, "buggy_pass": null}
+{"instance_id": "TRAIN_1575", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4294", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_261", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4827", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2567", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3839", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2750", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4051", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2571", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.53, "buggy_pass": null}
+{"instance_id": "TRAIN_2724", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3221", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_4768", "category": "Management", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute CREATE INDEX statements", "gold_seconds": 4.84, "buggy_pass": null}
+{"instance_id": "TRAIN_4856", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_2332", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2482", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.63, "buggy_pass": false}
+{"instance_id": "TRAIN_401", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3157", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.83, "buggy_pass": null}
+{"instance_id": "TRAIN_904", "category": "Management", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "No rows to update - test setup issue", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3467", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4847", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2606", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_937", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.18, "buggy_pass": null}
+{"instance_id": "TRAIN_1495", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_372", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4452", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1211", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2832", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2239", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1667", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.31, "buggy_pass": null}
+{"instance_id": "TRAIN_3069", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2452", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1039", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_125", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4960", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.09, "buggy_pass": null}
+{"instance_id": "TRAIN_874", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2870", "category": "Management", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 2: interrupted", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4290", "category": "Management", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1578", "category": "Management", "db_id": "book_publishing_company", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "No authors with '#' in address found for testing", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2341", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4947", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_567", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3294", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": false}
+{"instance_id": "TRAIN_4695", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_203", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1527", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.23, "buggy_pass": null}
+{"instance_id": "TRAIN_1330", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2948", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3594", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_365", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4928", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_449", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2406", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.24, "buggy_pass": null}
+{"instance_id": "TRAIN_2924", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2467", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.3, "buggy_pass": false}
+{"instance_id": "TRAIN_2895", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": false}
+{"instance_id": "TRAIN_2447", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3548", "category": "Management", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute pred_sqls", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_3187", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_3554", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to execute CREATE TABLE statements", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1949", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2956", "category": "Management", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL execution failed: no such table: example", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_872", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4396", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4215", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4883", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4718", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1587", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4091", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2420", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.12, "buggy_pass": null}
+{"instance_id": "TRAIN_1825", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1418", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.39, "buggy_pass": null}
+{"instance_id": "TRAIN_3180", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3087", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.44, "buggy_pass": null}
+{"instance_id": "TRAIN_3220", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1018", "category": "Management", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Failed to create index: execution error", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1355", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.39, "buggy_pass": null}
+{"instance_id": "TRAIN_3508", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.4, "buggy_pass": null}
+{"instance_id": "TRAIN_985", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4759", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4964", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4899", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3717", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2292", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query failed with error - likely due to column count mismatch in INSERT SELECT statement", "gold_seconds": 0.44, "buggy_pass": null}
+{"instance_id": "TRAIN_4418", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1315", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.13, "buggy_pass": null}
+{"instance_id": "TRAIN_4200", "category": "Management", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query failed with error", "gold_seconds": 1.59, "buggy_pass": null}
+{"instance_id": "TRAIN_1233", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2307", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2201", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_379", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.09, "buggy_pass": null}
+{"instance_id": "TRAIN_1228", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4812", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query execution failed with error", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1141", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.37, "buggy_pass": null}
+{"instance_id": "TRAIN_2444", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_342", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1511", "category": "Management", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_3279", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.65, "buggy_pass": false}
+{"instance_id": "TRAIN_4409", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.18, "buggy_pass": null}
+{"instance_id": "TRAIN_544", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.56, "buggy_pass": null}
+{"instance_id": "TRAIN_3372", "category": "Management", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1166", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_1717", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3483", "category": "Management", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3592", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_2731", "category": "Management", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Expected [{'a': 1}, {'b': 2}, {'c': 0.5}, {'d': 2.2}, {'e': 2.4}, {'f': 3.5}, {'g': 1.7}, {'h': 5.4}, {'i': 8.9}] but found ['{\"a\":1}', '{\"b\":2}', '{\"c\":0.5}', '{\"d\":2.2}', '{\"e\":2.4}', '{\"f\":3.5}', '{\"g\":1.7}', '{\"h\":5.4}', '{\"i\":8.9}']", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2872", "category": "Management", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2124", "category": "Management", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_704", "category": "Management", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.54, "buggy_pass": false}
+{"instance_id": "TRAIN_883", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_912", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_156", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1678", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.43, "buggy_pass": null}
+{"instance_id": "TRAIN_77", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.24, "buggy_pass": null}
+{"instance_id": "TRAIN_30", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_2546", "category": "Management", "db_id": "book_publishing_company", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2328", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1868", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_11", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4159", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1615", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_2343", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.75, "buggy_pass": null}
+{"instance_id": "TRAIN_4224", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3540", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_214", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4450", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2002", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4199", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3347", "category": "Management", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4182", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1288", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_432", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query execution failed with error", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2691", "category": "Management", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.15, "buggy_pass": null}
+{"instance_id": "TRAIN_3224", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1974", "category": "Management", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_2317", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_910", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4582", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.18, "buggy_pass": null}
+{"instance_id": "TRAIN_2102", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_1079", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.11, "buggy_pass": null}
+{"instance_id": "TRAIN_3043", "category": "Management", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1647", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.26, "buggy_pass": null}
+{"instance_id": "TRAIN_2986", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3758", "category": "Management", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4914", "category": "Management", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_249", "category": "Management", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "View results do not match expected output. Cumulative salary calculation is incorrect.", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2078", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2092", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.0, "buggy_pass": null}
+{"instance_id": "TRAIN_1251", "category": "Management", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3331", "category": "Management", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2951", "category": "Management", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1732", "category": "Management", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.61, "buggy_pass": null}
+{"instance_id": "TRAIN_703", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4465", "category": "Management", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4381", "category": "Management", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4404", "category": "Management", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.12, "buggy_pass": null}
+{"instance_id": "TRAIN_4228", "category": "Management", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query failed with error", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4421", "category": "Management", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4505", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.26, "buggy_pass": false}
+{"instance_id": "TRAIN_1909", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1471", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4724", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.42, "buggy_pass": false}
+{"instance_id": "TRAIN_4293", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": false}
+{"instance_id": "TRAIN_2066", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.5, "buggy_pass": null}
+{"instance_id": "TRAIN_4014", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1334", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4137", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_459", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1382", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2551", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3045", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3820", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_172", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3858", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3160", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2993", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1276", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.09, "buggy_pass": null}
+{"instance_id": "TRAIN_85", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_2323", "category": "Personalization", "db_id": "movie_3", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex returned 0 but expected 1.", "gold_seconds": 11.0, "buggy_pass": null}
+{"instance_id": "TRAIN_1454", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.07, "buggy_pass": false}
+{"instance_id": "TRAIN_3151", "category": "Personalization", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.18, "buggy_pass": null}
+{"instance_id": "TRAIN_4367", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_146", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 12.3, "buggy_pass": null}
+{"instance_id": "TRAIN_3514", "category": "Personalization", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.32, "buggy_pass": null}
+{"instance_id": "TRAIN_566", "category": "Personalization", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1375", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1991", "category": "Personalization", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.93, "buggy_pass": null}
+{"instance_id": "TRAIN_2573", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4739", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_41", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2860", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4589", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4968", "category": "Personalization", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.28, "buggy_pass": null}
+{"instance_id": "TRAIN_36", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_273", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1383", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_781", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3339", "category": "Personalization", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 1.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4285", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3470", "category": "Personalization", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed to execute", "gold_seconds": 1.21, "buggy_pass": null}
+{"instance_id": "TRAIN_1640", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_4600", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.2, "buggy_pass": null}
+{"instance_id": "TRAIN_2098", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4650", "category": "Personalization", "db_id": "books", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.73, "buggy_pass": null}
+{"instance_id": "TRAIN_228", "category": "Personalization", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "SQL execution failed", "gold_seconds": 10.64, "buggy_pass": null}
+{"instance_id": "TRAIN_2061", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.76, "buggy_pass": null}
+{"instance_id": "TRAIN_296", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.5, "buggy_pass": null}
+{"instance_id": "TRAIN_1370", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3287", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.14, "buggy_pass": null}
+{"instance_id": "TRAIN_93", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2014", "category": "Personalization", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1", "gold_seconds": 10.22, "buggy_pass": null}
+{"instance_id": "TRAIN_3584", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4460", "category": "Personalization", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.37, "buggy_pass": null}
+{"instance_id": "TRAIN_3340", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.73, "buggy_pass": null}
+{"instance_id": "TRAIN_3235", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1630", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4742", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1865", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1365", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.45, "buggy_pass": null}
+{"instance_id": "TRAIN_920", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_4407", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.91, "buggy_pass": null}
+{"instance_id": "TRAIN_3521", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1566", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.83, "buggy_pass": null}
+{"instance_id": "TRAIN_2583", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3546", "category": "Personalization", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_728", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1004", "category": "Personalization", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.08, "buggy_pass": null}
+{"instance_id": "TRAIN_1992", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3617", "category": "Personalization", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2262", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.13, "buggy_pass": null}
+{"instance_id": "TRAIN_682", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.18, "buggy_pass": null}
+{"instance_id": "TRAIN_989", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.24, "buggy_pass": null}
+{"instance_id": "TRAIN_2878", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.31, "buggy_pass": null}
+{"instance_id": "TRAIN_4490", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.85, "buggy_pass": null}
+{"instance_id": "TRAIN_1658", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_686", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_806", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.62, "buggy_pass": null}
+{"instance_id": "TRAIN_1572", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4336", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1563", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4774", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1204", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1816", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4773", "category": "Personalization", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2366", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2990", "category": "Personalization", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4441", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3191", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": false}
+{"instance_id": "TRAIN_1967", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3116", "category": "Personalization", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 3: interrupted", "gold_seconds": 10.22, "buggy_pass": null}
+{"instance_id": "TRAIN_834", "category": "Personalization", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2024", "category": "Personalization", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.45, "buggy_pass": null}
+{"instance_id": "TRAIN_3764", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 7.44, "buggy_pass": null}
+{"instance_id": "TRAIN_2428", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4019", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2222", "category": "Personalization", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.61, "buggy_pass": false}
+{"instance_id": "TRAIN_3773", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_1453", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2783", "category": "Personalization", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL execution failed", "gold_seconds": 10.62, "buggy_pass": null}
+{"instance_id": "TRAIN_2166", "category": "Personalization", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_207", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3118", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.28, "buggy_pass": null}
+{"instance_id": "TRAIN_4472", "category": "Personalization", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1272", "category": "Personalization", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.82, "buggy_pass": null}
+{"instance_id": "TRAIN_448", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2787", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1685", "category": "Personalization", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.06, "buggy_pass": null}
+{"instance_id": "TRAIN_1964", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_921", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.41, "buggy_pass": null}
+{"instance_id": "TRAIN_4324", "category": "Personalization", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.22, "buggy_pass": null}
+{"instance_id": "TRAIN_2897", "category": "Personalization", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query execution failed with error", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3791", "category": "Personalization", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.99, "buggy_pass": null}
+{"instance_id": "TRAIN_4021", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3644", "category": "Personalization", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3364", "category": "Personalization", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Predicted SQL failed with error", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_1629", "category": "Personalization", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.59, "buggy_pass": null}
+{"instance_id": "TRAIN_2518", "category": "Personalization", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.15, "buggy_pass": null}
+{"instance_id": "TRAIN_3855", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4328", "category": "Personalization", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3701", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_4944", "category": "Personalization", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1677", "category": "Personalization", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.18, "buggy_pass": null}
+{"instance_id": "TRAIN_2088", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.47, "buggy_pass": false}
+{"instance_id": "TRAIN_1584", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4840", "category": "Personalization", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1596", "category": "Personalization", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1. Query results do not match the correct solution.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4541", "category": "Personalization", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_803", "category": "Personalization", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_3579", "category": "Personalization", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2115", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": false}
+{"instance_id": "TRAIN_1902", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.65, "buggy_pass": null}
+{"instance_id": "TRAIN_2223", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3409", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.47, "buggy_pass": null}
+{"instance_id": "TRAIN_1603", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1363", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2782", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.98, "buggy_pass": null}
+{"instance_id": "TRAIN_797", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2119", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": false}
+{"instance_id": "TRAIN_2033", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3323", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_511", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.35, "buggy_pass": null}
+{"instance_id": "TRAIN_2422", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.9, "buggy_pass": false}
+{"instance_id": "TRAIN_4670", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.09, "buggy_pass": null}
+{"instance_id": "TRAIN_630", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.34, "buggy_pass": null}
+{"instance_id": "TRAIN_3248", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.19, "buggy_pass": null}
+{"instance_id": "TRAIN_2031", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.93, "buggy_pass": null}
+{"instance_id": "TRAIN_2216", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.95, "buggy_pass": null}
+{"instance_id": "TRAIN_208", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4208", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.56, "buggy_pass": null}
+{"instance_id": "TRAIN_3683", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.09, "buggy_pass": null}
+{"instance_id": "TRAIN_4507", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 11.88, "buggy_pass": null}
+{"instance_id": "TRAIN_3689", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.14, "buggy_pass": null}
+{"instance_id": "TRAIN_391", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1372", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4778", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_822", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2734", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_96", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.89, "buggy_pass": null}
+{"instance_id": "TRAIN_4111", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.12, "buggy_pass": null}
+{"instance_id": "TRAIN_4316", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_908", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4298", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1037", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.92, "buggy_pass": null}
+{"instance_id": "TRAIN_2752", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_109", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1121", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4784", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.41, "buggy_pass": null}
+{"instance_id": "TRAIN_3450", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.63, "buggy_pass": null}
+{"instance_id": "TRAIN_2036", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2246", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_3501", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1942", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_3725", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_2945", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.26, "buggy_pass": null}
+{"instance_id": "TRAIN_4061", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.58, "buggy_pass": null}
+{"instance_id": "TRAIN_3960", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1371", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4526", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4816", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.07, "buggy_pass": null}
+{"instance_id": "TRAIN_4241", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.15, "buggy_pass": null}
+{"instance_id": "TRAIN_4574", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3602", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.51, "buggy_pass": null}
+{"instance_id": "TRAIN_4830", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3659", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.69, "buggy_pass": null}
+{"instance_id": "TRAIN_984", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1641", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3217", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.12, "buggy_pass": null}
+{"instance_id": "TRAIN_3200", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.47, "buggy_pass": null}
+{"instance_id": "TRAIN_3206", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.32, "buggy_pass": null}
+{"instance_id": "TRAIN_551", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4476", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.71, "buggy_pass": null}
+{"instance_id": "TRAIN_1919", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4462", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_4030", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2869", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2852", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.46, "buggy_pass": null}
+{"instance_id": "TRAIN_4264", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.78, "buggy_pass": null}
+{"instance_id": "TRAIN_204", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.48, "buggy_pass": null}
+{"instance_id": "TRAIN_4070", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1875", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.2, "buggy_pass": null}
+{"instance_id": "TRAIN_1210", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.27, "buggy_pass": null}
+{"instance_id": "TRAIN_2936", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3686", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.34, "buggy_pass": null}
+{"instance_id": "TRAIN_4606", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_357", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4426", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.31, "buggy_pass": null}
+{"instance_id": "TRAIN_1369", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1514", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2930", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.12, "buggy_pass": null}
+{"instance_id": "TRAIN_4274", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3335", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.08, "buggy_pass": null}
+{"instance_id": "TRAIN_2613", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.46, "buggy_pass": null}
+{"instance_id": "TRAIN_691", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1940", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.63, "buggy_pass": null}
+{"instance_id": "TRAIN_4155", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_549", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.4, "buggy_pass": null}
+{"instance_id": "TRAIN_2432", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.86, "buggy_pass": null}
+{"instance_id": "TRAIN_3932", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_1015", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3658", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.34, "buggy_pass": null}
+{"instance_id": "TRAIN_234", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": false}
+{"instance_id": "TRAIN_1502", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.96, "buggy_pass": null}
+{"instance_id": "TRAIN_3019", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_596", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": false}
+{"instance_id": "TRAIN_2850", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.27, "buggy_pass": null}
+{"instance_id": "TRAIN_4873", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3197", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.34, "buggy_pass": null}
+{"instance_id": "TRAIN_2231", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_3827", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_605", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.92, "buggy_pass": null}
+{"instance_id": "TRAIN_1010", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_4498", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_571", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_21", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3161", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4260", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.44, "buggy_pass": null}
+{"instance_id": "TRAIN_4493", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1129", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 7.56, "buggy_pass": null}
+{"instance_id": "TRAIN_1199", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.85, "buggy_pass": null}
+{"instance_id": "TRAIN_681", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.54, "buggy_pass": null}
+{"instance_id": "TRAIN_4497", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_565", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_773", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.27, "buggy_pass": null}
+{"instance_id": "TRAIN_4250", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.68, "buggy_pass": null}
+{"instance_id": "TRAIN_4401", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3814", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.52, "buggy_pass": null}
+{"instance_id": "TRAIN_4528", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.91, "buggy_pass": null}
+{"instance_id": "TRAIN_3107", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_711", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_856", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.35, "buggy_pass": null}
+{"instance_id": "TRAIN_4752", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.76, "buggy_pass": null}
+{"instance_id": "TRAIN_1184", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2929", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.26, "buggy_pass": null}
+{"instance_id": "TRAIN_3688", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.19, "buggy_pass": null}
+{"instance_id": "TRAIN_578", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.57, "buggy_pass": null}
+{"instance_id": "TRAIN_926", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1695", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.93, "buggy_pass": null}
+{"instance_id": "TRAIN_2626", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3048", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2495", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_331", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.59, "buggy_pass": false}
+{"instance_id": "TRAIN_2276", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.13, "buggy_pass": null}
+{"instance_id": "TRAIN_1082", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": false}
+{"instance_id": "TRAIN_506", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.9, "buggy_pass": null}
+{"instance_id": "TRAIN_3120", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.13, "buggy_pass": null}
+{"instance_id": "TRAIN_2704", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.74, "buggy_pass": null}
+{"instance_id": "TRAIN_362", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2693", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.14, "buggy_pass": null}
+{"instance_id": "TRAIN_4525", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.67, "buggy_pass": null}
+{"instance_id": "TRAIN_1163", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.13, "buggy_pass": null}
+{"instance_id": "TRAIN_2699", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3124", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4876", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_761", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1602", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3850", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1549", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4411", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Prediction query failed", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3653", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2094", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_4217", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.79, "buggy_pass": null}
+{"instance_id": "TRAIN_3", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.12, "buggy_pass": null}
+{"instance_id": "TRAIN_2833", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.27, "buggy_pass": null}
+{"instance_id": "TRAIN_4583", "category": "Query", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.41, "buggy_pass": null}
+{"instance_id": "TRAIN_4461", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_574", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_299", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.15, "buggy_pass": null}
+{"instance_id": "TRAIN_2368", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_954", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.69, "buggy_pass": null}
+{"instance_id": "TRAIN_1634", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4398", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1323", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.59, "buggy_pass": false}
+{"instance_id": "TRAIN_4872", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.25, "buggy_pass": null}
+{"instance_id": "TRAIN_1475", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_693", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_2416", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1835", "category": "Query", "db_id": "car_retails", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Prediction query failed", "gold_seconds": 10.06, "buggy_pass": null}
+{"instance_id": "TRAIN_4337", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.51, "buggy_pass": null}
+{"instance_id": "TRAIN_4804", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_162", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.17, "buggy_pass": null}
+{"instance_id": "TRAIN_2958", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_648", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_784", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_369", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1838", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_4108", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_720", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4320", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.09, "buggy_pass": false}
+{"instance_id": "TRAIN_3626", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.4, "buggy_pass": null}
+{"instance_id": "TRAIN_3271", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2138", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1169", "category": "Query", "db_id": "chinook", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4438", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2541", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_1347", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2139", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4187", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.36, "buggy_pass": null}
+{"instance_id": "TRAIN_260", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_624", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1915", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.25, "buggy_pass": null}
+{"instance_id": "TRAIN_1443", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3936", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3511", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.62, "buggy_pass": null}
+{"instance_id": "TRAIN_2566", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.13, "buggy_pass": null}
+{"instance_id": "TRAIN_3144", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.56, "buggy_pass": null}
+{"instance_id": "TRAIN_1834", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.97, "buggy_pass": null}
+{"instance_id": "TRAIN_3948", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_266", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_2153", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Solution query failed", "gold_seconds": 10.28, "buggy_pass": null}
+{"instance_id": "TRAIN_1263", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.18, "buggy_pass": null}
+{"instance_id": "TRAIN_3783", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_807", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.29, "buggy_pass": null}
+{"instance_id": "TRAIN_3097", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1651", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.21, "buggy_pass": null}
+{"instance_id": "TRAIN_1207", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_1926", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2123", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.44, "buggy_pass": null}
+{"instance_id": "TRAIN_3781", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.18, "buggy_pass": null}
+{"instance_id": "TRAIN_1055", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_3489", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.73, "buggy_pass": null}
+{"instance_id": "TRAIN_3889", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_2800", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4350", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.09, "buggy_pass": null}
+{"instance_id": "TRAIN_4963", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.53, "buggy_pass": null}
+{"instance_id": "TRAIN_4630", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2339", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2401", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_2610", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1859", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.36, "buggy_pass": null}
+{"instance_id": "TRAIN_4988", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_175", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1374", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3172", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3238", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4714", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_3038", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2638", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_1181", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4560", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1179", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4116", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1366", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2865", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.38, "buggy_pass": null}
+{"instance_id": "TRAIN_3312", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3311", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4918", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.47, "buggy_pass": null}
+{"instance_id": "TRAIN_3011", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_307", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3832", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_1341", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4565", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.33, "buggy_pass": null}
+{"instance_id": "TRAIN_1464", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_684", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_4712", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3670", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.62, "buggy_pass": null}
+{"instance_id": "TRAIN_210", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3981", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.19, "buggy_pass": null}
+{"instance_id": "TRAIN_1822", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2212", "category": "Query", "db_id": "movie_3", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_593", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3923", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4279", "category": "Query", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1389", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.3, "buggy_pass": null}
+{"instance_id": "TRAIN_1522", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4603", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.29, "buggy_pass": null}
+{"instance_id": "TRAIN_378", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2434", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_436", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.06, "buggy_pass": null}
+{"instance_id": "TRAIN_4022", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.55, "buggy_pass": null}
+{"instance_id": "TRAIN_147", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.07, "buggy_pass": null}
+{"instance_id": "TRAIN_2410", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": false}
+{"instance_id": "TRAIN_1707", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.15, "buggy_pass": null}
+{"instance_id": "TRAIN_529", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.12, "buggy_pass": null}
+{"instance_id": "TRAIN_2149", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3468", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 12.15, "buggy_pass": null}
+{"instance_id": "TRAIN_3721", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 11.6, "buggy_pass": null}
+{"instance_id": "TRAIN_2622", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2776", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.72, "buggy_pass": null}
+{"instance_id": "TRAIN_3314", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4588", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.89, "buggy_pass": null}
+{"instance_id": "TRAIN_2356", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_801", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1386", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.42, "buggy_pass": null}
+{"instance_id": "TRAIN_3369", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2625", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.27, "buggy_pass": null}
+{"instance_id": "TRAIN_2808", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.42, "buggy_pass": null}
+{"instance_id": "TRAIN_4088", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.17, "buggy_pass": false}
+{"instance_id": "TRAIN_3046", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_929", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_4894", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.29, "buggy_pass": null}
+{"instance_id": "TRAIN_3103", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_811", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_654", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.39, "buggy_pass": null}
+{"instance_id": "TRAIN_1023", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4866", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2887", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_507", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.54, "buggy_pass": null}
+{"instance_id": "TRAIN_2291", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2413", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_808", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2156", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_443", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_3917", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1145", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.63, "buggy_pass": null}
+{"instance_id": "TRAIN_3432", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.22, "buggy_pass": null}
+{"instance_id": "TRAIN_3259", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2300", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2744", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.91, "buggy_pass": null}
+{"instance_id": "TRAIN_1054", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4371", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.01, "buggy_pass": false}
+{"instance_id": "TRAIN_2547", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2325", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.08, "buggy_pass": null}
+{"instance_id": "TRAIN_4601", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.15, "buggy_pass": null}
+{"instance_id": "TRAIN_2915", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_1546", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.17, "buggy_pass": null}
+{"instance_id": "TRAIN_698", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_746", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.05, "buggy_pass": false}
+{"instance_id": "TRAIN_1217", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.26, "buggy_pass": null}
+{"instance_id": "TRAIN_838", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2578", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.28, "buggy_pass": null}
+{"instance_id": "TRAIN_4897", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.25, "buggy_pass": null}
+{"instance_id": "TRAIN_1509", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3802", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.18, "buggy_pass": false}
+{"instance_id": "TRAIN_1254", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2760", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1252", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3426", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.4, "buggy_pass": null}
+{"instance_id": "TRAIN_2784", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": false}
+{"instance_id": "TRAIN_1224", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.79, "buggy_pass": null}
+{"instance_id": "TRAIN_170", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.89, "buggy_pass": null}
+{"instance_id": "TRAIN_258", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.34, "buggy_pass": false}
+{"instance_id": "TRAIN_4922", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3490", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3121", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.47, "buggy_pass": null}
+{"instance_id": "TRAIN_3682", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3666", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.35, "buggy_pass": null}
+{"instance_id": "TRAIN_2756", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.25, "buggy_pass": null}
+{"instance_id": "TRAIN_4920", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1946", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1598", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.82, "buggy_pass": null}
+{"instance_id": "TRAIN_3213", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4700", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3083", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1553", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_832", "category": "Query", "db_id": "movie_3", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.99, "buggy_pass": null}
+{"instance_id": "TRAIN_800", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_1317", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2236", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4512", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.05, "buggy_pass": null}
+{"instance_id": "TRAIN_3755", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.88, "buggy_pass": null}
+{"instance_id": "TRAIN_2063", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4668", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.51, "buggy_pass": null}
+{"instance_id": "TRAIN_1469", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.07, "buggy_pass": null}
+{"instance_id": "TRAIN_248", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_1299", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_116", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2087", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.07, "buggy_pass": null}
+{"instance_id": "TRAIN_128", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.37, "buggy_pass": null}
+{"instance_id": "TRAIN_1536", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1827", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3630", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4135", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.58, "buggy_pass": null}
+{"instance_id": "TRAIN_4420", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 2: interrupted", "gold_seconds": 10.55, "buggy_pass": null}
+{"instance_id": "TRAIN_918", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.4, "buggy_pass": null}
+{"instance_id": "TRAIN_3556", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2449", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.27, "buggy_pass": null}
+{"instance_id": "TRAIN_1610", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.22, "buggy_pass": null}
+{"instance_id": "TRAIN_54", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.62, "buggy_pass": null}
+{"instance_id": "TRAIN_4592", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2537", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_2609", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.39, "buggy_pass": null}
+{"instance_id": "TRAIN_3302", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3562", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1692", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.07, "buggy_pass": null}
+{"instance_id": "TRAIN_3296", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.16, "buggy_pass": null}
+{"instance_id": "TRAIN_323", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4672", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.59, "buggy_pass": null}
+{"instance_id": "TRAIN_1795", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.85, "buggy_pass": null}
+{"instance_id": "TRAIN_879", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.28, "buggy_pass": null}
+{"instance_id": "TRAIN_4568", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_350", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.14, "buggy_pass": null}
+{"instance_id": "TRAIN_3570", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
+{"instance_id": "TRAIN_3979", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3317", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.21, "buggy_pass": null}
+{"instance_id": "TRAIN_2721", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.09, "buggy_pass": null}
+{"instance_id": "TRAIN_4785", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3289", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4220", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.11, "buggy_pass": null}
+{"instance_id": "TRAIN_2664", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.06, "buggy_pass": null}
+{"instance_id": "TRAIN_2160", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.91, "buggy_pass": null}
+{"instance_id": "TRAIN_1775", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3544", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3440", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3641", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 3.1, "buggy_pass": null}
+{"instance_id": "TRAIN_2694", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_835", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.9, "buggy_pass": null}
+{"instance_id": "TRAIN_4422", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3991", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 5.18, "buggy_pass": null}
+{"instance_id": "TRAIN_265", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_86", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_4777", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 4.96, "buggy_pass": null}
+{"instance_id": "TRAIN_3696", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.26, "buggy_pass": false}
+{"instance_id": "TRAIN_464", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.15, "buggy_pass": null}
+{"instance_id": "TRAIN_2703", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_237", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.72, "buggy_pass": false}
+{"instance_id": "TRAIN_3896", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.19, "buggy_pass": null}
+{"instance_id": "TRAIN_3278", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "exec_error", "gold_error": "query 1: no such column: a.details", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_3588", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4909", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.26, "buggy_pass": null}
+{"instance_id": "TRAIN_3030", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.21, "buggy_pass": null}
+{"instance_id": "TRAIN_3886", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.43, "buggy_pass": null}
+{"instance_id": "TRAIN_2072", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.99, "buggy_pass": null}
+{"instance_id": "TRAIN_1153", "category": "Query", "db_id": "hockey", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.84, "buggy_pass": null}
+{"instance_id": "TRAIN_2700", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4299", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4131", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3870", "category": "Query", "db_id": "movie_3", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.29, "buggy_pass": null}
+{"instance_id": "TRAIN_4416", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2804", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 7.11, "buggy_pass": null}
+{"instance_id": "TRAIN_4544", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4891", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 11.53, "buggy_pass": null}
+{"instance_id": "TRAIN_2484", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_42", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.66, "buggy_pass": null}
+{"instance_id": "TRAIN_533", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_181", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.13, "buggy_pass": null}
+{"instance_id": "TRAIN_1716", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.74, "buggy_pass": null}
+{"instance_id": "TRAIN_706", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.09, "buggy_pass": null}
+{"instance_id": "TRAIN_4087", "category": "Query", "db_id": "hockey", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 11.61, "buggy_pass": null}
+{"instance_id": "TRAIN_4304", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.08, "buggy_pass": null}
+{"instance_id": "TRAIN_152", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4934", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4558", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.39, "buggy_pass": null}
+{"instance_id": "TRAIN_4435", "category": "Query", "db_id": "movie_3", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.13, "buggy_pass": null}
+{"instance_id": "TRAIN_864", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.31, "buggy_pass": null}
+{"instance_id": "TRAIN_2457", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.17, "buggy_pass": null}
+{"instance_id": "TRAIN_3916", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_35", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 11.36, "buggy_pass": false}
+{"instance_id": "TRAIN_1782", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.39, "buggy_pass": null}
+{"instance_id": "TRAIN_2005", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 2.16, "buggy_pass": null}
+{"instance_id": "TRAIN_747", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.17, "buggy_pass": null}
+{"instance_id": "TRAIN_4875", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.04, "buggy_pass": null}
+{"instance_id": "TRAIN_1073", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.81, "buggy_pass": null}
+{"instance_id": "TRAIN_1332", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2540", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.55, "buggy_pass": null}
+{"instance_id": "TRAIN_2022", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_56", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.21, "buggy_pass": null}
+{"instance_id": "TRAIN_2504", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.19, "buggy_pass": null}
+{"instance_id": "TRAIN_4547", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.09, "buggy_pass": null}
+{"instance_id": "TRAIN_3477", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_470", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_1741", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_3272", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.58, "buggy_pass": null}
+{"instance_id": "TRAIN_3318", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_631", "category": "Query", "db_id": "netflix", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match", "gold_seconds": 10.03, "buggy_pass": null}
+{"instance_id": "TRAIN_1896", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3669", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1754", "category": "Query", "db_id": "hockey", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_2219", "category": "Query", "db_id": "movie_3", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_4958", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.79, "buggy_pass": null}
+{"instance_id": "TRAIN_1322", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_3710", "category": "Query", "db_id": "employees", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_2000", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_4667", "category": "Query", "db_id": "olympics", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "ex_base returned 0 but expected 1.", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_474", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.07, "buggy_pass": null}
+{"instance_id": "TRAIN_664", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1691", "category": "Query", "db_id": "books", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Query results do not match: DENSE_RANK groupid differs due to incorrect ORDER BY in window function", "gold_seconds": 10.04, "buggy_pass": null}
+{"instance_id": "TRAIN_2888", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.83, "buggy_pass": null}
+{"instance_id": "TRAIN_351", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "exec_error", "gold_error": "query 1: no such column: user_details", "gold_seconds": 0.0, "buggy_pass": null}
+{"instance_id": "TRAIN_1531", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.05, "buggy_pass": null}
+{"instance_id": "TRAIN_4658", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3159", "category": "Query", "db_id": "address", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Solution query execution failed", "gold_seconds": 10.0, "buggy_pass": null}
+{"instance_id": "TRAIN_57", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.4, "buggy_pass": null}
+{"instance_id": "TRAIN_3924", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": null}
+{"instance_id": "TRAIN_3461", "category": "Query", "db_id": "airline", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1504", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.08, "buggy_pass": null}
+{"instance_id": "TRAIN_1804", "category": "Query", "db_id": "lego", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 7.19, "buggy_pass": null}
+{"instance_id": "TRAIN_769", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1576", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_366", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.89, "buggy_pass": null}
+{"instance_id": "TRAIN_1917", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_663", "category": "Query", "db_id": "public_review_platform", "gold_pass": false, "gold_stage": "test_failed", "gold_error": "Solution query failed", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1138", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.25, "buggy_pass": null}
+{"instance_id": "TRAIN_1706", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_1705", "category": "Query", "db_id": "book_publishing_company", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_3207", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.97, "buggy_pass": null}
+{"instance_id": "TRAIN_270", "category": "Query", "db_id": "address", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.03, "buggy_pass": null}
+{"instance_id": "TRAIN_3642", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.25, "buggy_pass": null}
+{"instance_id": "TRAIN_4006", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.1, "buggy_pass": null}
+{"instance_id": "TRAIN_1840", "category": "Query", "db_id": "chinook", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 8.35, "buggy_pass": null}
+{"instance_id": "TRAIN_4683", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.92, "buggy_pass": null}
+{"instance_id": "TRAIN_4843", "category": "Query", "db_id": "car_retails", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 6.83, "buggy_pass": null}
+{"instance_id": "TRAIN_1605", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": false}
+{"instance_id": "TRAIN_1198", "category": "Query", "db_id": "employees", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.04, "buggy_pass": null}
+{"instance_id": "TRAIN_4513", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 1.37, "buggy_pass": false}
+{"instance_id": "TRAIN_1349", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 10.08, "buggy_pass": null}
+{"instance_id": "TRAIN_2911", "category": "Query", "db_id": "public_review_platform", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.69, "buggy_pass": null}
+{"instance_id": "TRAIN_4572", "category": "Query", "db_id": "airline", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.02, "buggy_pass": null}
+{"instance_id": "TRAIN_4083", "category": "Query", "db_id": "netflix", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.33, "buggy_pass": null}
+{"instance_id": "TRAIN_3593", "category": "Query", "db_id": "olympics", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.39, "buggy_pass": null}
+{"instance_id": "TRAIN_955", "category": "Query", "db_id": "lego", "gold_pass": false, "gold_stage": "timeout", "gold_error": "query 1: interrupted", "gold_seconds": 10.01, "buggy_pass": null}
+{"instance_id": "TRAIN_2162", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 9.9, "buggy_pass": null}
+{"instance_id": "TRAIN_3759", "category": "Query", "db_id": "books", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.01, "buggy_pass": null}
+{"instance_id": "TRAIN_340", "category": "Query", "db_id": "hockey", "gold_pass": true, "gold_stage": "passed", "gold_error": "", "gold_seconds": 0.02, "buggy_pass": false}
