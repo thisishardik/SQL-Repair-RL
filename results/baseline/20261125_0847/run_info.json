@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "pred_path": "preds_qwen1.5b_informed.jsonl",
+  "max_new_tokens": 512,
+  "k_attempts": 4,
+  "temperature": 0.8,
+  "preprocess_skipped": {
+    "CREATE EXTENSION postgis": "near \"EXTENSION\": syntax error",
+    "CREATE TABLE resource_usage_2 (learner_code INTEGER, resource_key INTEGER, rating INTEGER, usage_date DATE)": "table resource_usage_2 already exists",
+    "CREATE EXTENSION IF NOT EXISTS tablefunc": "near \"EXTENSION\": syntax error",
+    "CREATE EXTENSION IF NOT EXISTS postgis": "near \"EXTENSION\": syntax error",
+    "INSERT INTO cards (id, setCode, isReprint, cardName) VALUES (1, 'SET_A', 1, 'Card A1'), (2, 'SET_A', 0, 'Card A2'), (3, 'SET_A', 0, 'Card A3'), (4, 'SET_B', 0, 'Card B1'), (5, 'SET_B', 0, 'Card B2'), ": "table cards has no column named cardName",
+    "INSERT INTO event (event_id, event_name, event_date, type, notes, location, status) VALUES ('recAlAwtBZ0Fqbr5K', 'Existing Event', '2023-11-01T18:00:00', 'Meeting', 'Pre-existing event', 'Room 101', '": "UNIQUE constraint failed: event.event_id",
+    "CREATE TABLE player_audits (player_id INTEGER, old_player_name TEXT, changed_on TEXT, audit_id INTEGER PRIMARY KEY AUTOINCREMENT, change_type TEXT DEFAULT 'UPDATE', changed_by TEXT, change_reason TEXT": "table player_audits already exists",
+    "CREATE TABLE orders (user_id INTEGER, email TEXT, segment TEXT, destination TEXT, revenue REAL)": "table orders already exists",
+    "CREATE TABLE cars (version TEXT)": "table cars already exists",
+    "CREATE TYPE atom_tab AS (atom_id TEXT)": "near \"TYPE\": syntax error",
+    "DROP SEQUENCE IF EXISTS budget_seq": "near \"SEQUENCE\": syntax error",
+    "CREATE OR REPLACE FUNCTION gap_fill_internal(s anyelement, v anyelement) AS $$ BEGIN RETURN COALESCE(v, s)": "near \"OR\": syntax error",
+    "END $$": "near \"$$\": syntax error",
+    "CREATE TABLE utm (row_id INTEGER NOT NULL, utm_campaign TEXT NULL, utm_source TEXT NULL, utm_medium TEXT NULL, utm_content TEXT NULL, utm_term TEXT NULL)": "table utm already exists",
+    "CREATE TABLE report (id INTEGER NOT NULL, date_of_visit DATE NOT NULL, sessions REAL NULL, pageviews REAL NULL, bounces REAL NULL, utm_campaign TEXT NULL, utm_source TEXT NULL, utm_medium TEXT NULL, u": "table report already exists"
+  }
+}

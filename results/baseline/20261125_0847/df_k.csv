@@ -1,0 +1,10 @@
+bug,kind,correct out of 4,for GRPO,attempt results
+wrong column,throws an error,3,learnable (mixed),"wrong result, correct, correct, correct"
+wrong table,throws an error,3,learnable (mixed),"correct, error, correct, correct"
+syntax error,throws an error,4,always solved,"correct, correct, correct, correct"
+missing join,throws an error,4,always solved,"correct, correct, correct, correct"
+aggregate in WHERE,throws an error,4,always solved,"correct, correct, correct, correct"
+missing GROUP BY,"runs, wrong answer",1,learnable (mixed),"error, correct, error, error"
+wrong filter,"runs, wrong answer",3,learnable (mixed),"correct, correct, correct, wrong result"
+wrong join key,"runs, wrong answer",3,learnable (mixed),"correct, correct, error, correct"
+wrong value,"runs, wrong answer",3,learnable (mixed),"correct, correct, wrong result, correct"

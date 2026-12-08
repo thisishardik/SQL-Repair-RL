@@ -1,0 +1,5 @@
+category,n,parsed,pred_runs,noop,buggy_errors,fixed_crash,correct
+Management,75,100.0,53.3,100.0,46.7,0.0,13.7
+Personalization,141,100.0,78.0,100.0,22.0,0.0,2.1
+Query,284,100.0,77.1,100.0,22.9,0.0,1.1
+ALL,500,100.0,73.8,100.0,26.2,0.0,3.2

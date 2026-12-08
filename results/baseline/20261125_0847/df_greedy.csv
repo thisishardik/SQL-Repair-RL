@@ -1,0 +1,10 @@
+bug,kind,result,model's fix
+wrong column,throws an error,correct,SELECT e.name FROM employees AS e JOIN departments AS d ON e.dept_id = d.id WHERE e.salary > 90000;
+wrong table,throws an error,correct,SELECT count(*) FROM projects;
+syntax error,throws an error,correct,"SELECT d.name, AVG(e.salary) FROM employees e JOIN departments d ON e.dept_id = d.id GROUP BY d.name;"
+missing join,throws an error,correct,"SELECT employees.name, departments.name FROM employees JOIN departments ON employees.dept_id = departments.id;"
+aggregate in WHERE,throws an error,correct,SELECT dept_id FROM employees GROUP BY dept_id HAVING count(*)  >  2;
+missing GROUP BY,"runs, wrong answer",correct,"SELECT dept_id, COUNT(*) FROM employees GROUP BY dept_id;"
+wrong filter,"runs, wrong answer",correct,SELECT name FROM employees WHERE hire_year > 2020;
+wrong join key,"runs, wrong answer",correct,"SELECT p.name, SUM(a.hours) AS total_hours FROM assignments a JOIN projects p ON a.project_id = p.id GROUP BY p.name ORDER BY total_hours DESC;"
+wrong value,"runs, wrong answer",correct,SELECT SUM(p.budget) FROM projects p JOIN departments d ON p.dept_id = d.id WHERE d.name = 'Engineering';
